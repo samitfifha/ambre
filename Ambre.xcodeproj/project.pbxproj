@@ -1,0 +1,632 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CF0000000000000000000002 /* AmbreKit in Frameworks */ = {isa = PBXBuildFile; productRef = CF0000000000000000000006 /* AmbreKit */; };
+		CF0000000000000000000003 /* AmbreKit in Frameworks */ = {isa = PBXBuildFile; productRef = CF0000000000000000000007 /* AmbreKit */; };
+		CF0000000000000000000004 /* ambre-hook in Embed Hook */ = {isa = PBXBuildFile; fileRef = CF000000000000000000000B /* ambre-hook */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		CF0000000000000000000022 /* AmbreKit in Frameworks */ = {isa = PBXBuildFile; productRef = CF0000000000000000000023 /* AmbreKit */; };
+		CF000000000000000000002E /* AmbreWidgetViews in Frameworks */ = {isa = PBXBuildFile; productRef = CF000000000000000000002F /* AmbreWidgetViews */; };
+		CF0000000000000000000030 /* AmbreKit in Frameworks */ = {isa = PBXBuildFile; productRef = CF0000000000000000000031 /* AmbreKit */; };
+		CF0000000000000000000032 /* AmbreWidgetViews in Frameworks */ = {isa = PBXBuildFile; productRef = CF0000000000000000000033 /* AmbreWidgetViews */; };
+		CF0000000000000000000034 /* AmbreWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CF0000000000000000000035 /* AmbreWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, CodeSignOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CF0000000000000000000005 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CF0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CF000000000000000000001B;
+			remoteInfo = "ambre-hook";
+		};
+		CF0000000000000000000036 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CF0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CF000000000000000000003A;
+			remoteInfo = AmbreWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CF0000000000000000000015 /* Embed Hook */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 6;
+			files = (
+				CF0000000000000000000004 /* ambre-hook in Embed Hook */,
+			);
+			name = "Embed Hook";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF0000000000000000000038 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CF0000000000000000000034 /* AmbreWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		CF000000000000000000000A /* Ambre.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Ambre.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF000000000000000000000B /* ambre-hook */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "ambre-hook"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF0000000000000000000024 /* AmbreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AmbreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF0000000000000000000035 /* AmbreWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AmbreWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		CF0000000000000000000009 /* Exceptions for "App" folder in "Ambre" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Ambre.entitlements,
+				Info.plist,
+			);
+			target = CF000000000000000000001A /* Ambre */;
+		};
+		CF0000000000000000000025 /* Exceptions for "App" folder in "AmbreTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Ambre.entitlements,
+				AmbreApp.swift,
+				Info.plist,
+			);
+			target = CF000000000000000000002A /* AmbreTests */;
+		};
+		CF0000000000000000000039 /* Exceptions for "Widget" folder in "AmbreWidget" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CF000000000000000000003A /* AmbreWidget */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CF0000000000000000000018 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CF0000000000000000000009 /* Exceptions for "App" folder in "Ambre" target */,
+				CF0000000000000000000025 /* Exceptions for "App" folder in "AmbreTests" target */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CF0000000000000000000019 /* Hook */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Hook;
+			sourceTree = "<group>";
+		};
+		CF0000000000000000000026 /* AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AppTests;
+			sourceTree = "<group>";
+		};
+		CF000000000000000000003B /* Widget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CF0000000000000000000039 /* Exceptions for "Widget" folder in "AmbreWidget" target */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CF0000000000000000000013 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF0000000000000000000002 /* AmbreKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF0000000000000000000017 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF0000000000000000000003 /* AmbreKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF0000000000000000000028 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF0000000000000000000022 /* AmbreKit in Frameworks */,
+				CF000000000000000000002E /* AmbreWidgetViews in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF000000000000000000003D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF0000000000000000000030 /* AmbreKit in Frameworks */,
+				CF0000000000000000000032 /* AmbreWidgetViews in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CF000000000000000000000C = {
+			isa = PBXGroup;
+			children = (
+				CF0000000000000000000018 /* App */,
+				CF0000000000000000000019 /* Hook */,
+				CF0000000000000000000026 /* AppTests */,
+				CF000000000000000000003B /* Widget */,
+				CF000000000000000000000D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CF000000000000000000000D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CF000000000000000000000A /* Ambre.app */,
+				CF000000000000000000000B /* ambre-hook */,
+				CF0000000000000000000024 /* AmbreTests.xctest */,
+				CF0000000000000000000035 /* AmbreWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CF000000000000000000001A /* Ambre */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF0000000000000000000010 /* Build configuration list for PBXNativeTarget "Ambre" */;
+			buildPhases = (
+				CF0000000000000000000012 /* Sources */,
+				CF0000000000000000000013 /* Frameworks */,
+				CF0000000000000000000014 /* Resources */,
+				CF0000000000000000000015 /* Embed Hook */,
+				CF0000000000000000000038 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CF0000000000000000000008 /* PBXTargetDependency */,
+				CF0000000000000000000037 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CF0000000000000000000018 /* App */,
+			);
+			name = Ambre;
+			packageProductDependencies = (
+				CF0000000000000000000006 /* AmbreKit */,
+			);
+			productName = Ambre;
+			productReference = CF000000000000000000000A /* Ambre.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CF000000000000000000001B /* ambre-hook */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF0000000000000000000011 /* Build configuration list for PBXNativeTarget "ambre-hook" */;
+			buildPhases = (
+				CF0000000000000000000016 /* Sources */,
+				CF0000000000000000000017 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CF0000000000000000000019 /* Hook */,
+			);
+			name = "ambre-hook";
+			packageProductDependencies = (
+				CF0000000000000000000007 /* AmbreKit */,
+			);
+			productName = "ambre-hook";
+			productReference = CF000000000000000000000B /* ambre-hook */;
+			productType = "com.apple.product-type.tool";
+		};
+		CF000000000000000000002A /* AmbreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF000000000000000000002D /* Build configuration list for PBXNativeTarget "AmbreTests" */;
+			buildPhases = (
+				CF0000000000000000000027 /* Sources */,
+				CF0000000000000000000028 /* Frameworks */,
+				CF0000000000000000000029 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CF0000000000000000000018 /* App */,
+				CF0000000000000000000026 /* AppTests */,
+			);
+			name = AmbreTests;
+			packageProductDependencies = (
+				CF0000000000000000000023 /* AmbreKit */,
+				CF000000000000000000002F /* AmbreWidgetViews */,
+			);
+			productName = AmbreTests;
+			productReference = CF0000000000000000000024 /* AmbreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CF000000000000000000003A /* AmbreWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF0000000000000000000041 /* Build configuration list for PBXNativeTarget "AmbreWidget" */;
+			buildPhases = (
+				CF000000000000000000003C /* Sources */,
+				CF000000000000000000003D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CF000000000000000000003B /* Widget */,
+			);
+			name = AmbreWidget;
+			packageProductDependencies = (
+				CF0000000000000000000031 /* AmbreKit */,
+				CF0000000000000000000033 /* AmbreWidgetViews */,
+			);
+			productName = AmbreWidget;
+			productReference = CF0000000000000000000035 /* AmbreWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CF0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2730;
+				LastUpgradeCheck = 2730;
+			};
+			buildConfigurationList = CF000000000000000000000F /* Build configuration list for PBXProject "Ambre" */;
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				fr,
+				Base,
+			);
+			mainGroup = CF000000000000000000000C;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				CF000000000000000000000E /* XCLocalSwiftPackageReference "Packages/AmbreKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CF000000000000000000000D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CF000000000000000000001A /* Ambre */,
+				CF000000000000000000001B /* ambre-hook */,
+				CF000000000000000000002A /* AmbreTests */,
+				CF000000000000000000003A /* AmbreWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CF0000000000000000000014 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF0000000000000000000029 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CF0000000000000000000012 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF0000000000000000000016 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF0000000000000000000027 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF000000000000000000003C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CF0000000000000000000008 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CF000000000000000000001B /* ambre-hook */;
+			targetProxy = CF0000000000000000000005 /* PBXContainerItemProxy */;
+		};
+		CF0000000000000000000037 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CF000000000000000000003A /* AmbreWidget */;
+			targetProxy = CF0000000000000000000036 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CF000000000000000000001C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_DEBUG_DYLIB = NO;
+				CODE_SIGN_IDENTITY = "Claude Feu"; /* nom du certificat dans le trousseau */
+				CODE_SIGN_STYLE = Manual;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		CF000000000000000000001D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_DEBUG_DYLIB = NO;
+				CODE_SIGN_IDENTITY = "Claude Feu"; /* nom du certificat dans le trousseau */
+				CODE_SIGN_STYLE = Manual;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		CF000000000000000000001E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = App/Ambre.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.samitfifha.ambre";
+				PRODUCT_NAME = "Ambre";
+			};
+			name = Debug;
+		};
+		CF000000000000000000001F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = App/Ambre.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.samitfifha.ambre";
+				PRODUCT_NAME = "Ambre";
+			};
+			name = Release;
+		};
+		CF0000000000000000000020 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CREATE_INFOPLIST_SECTION_IN_BINARY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.samitfifha.ambre.hook";
+				PRODUCT_NAME = "ambre-hook";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		CF0000000000000000000021 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CREATE_INFOPLIST_SECTION_IN_BINARY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.samitfifha.ambre.hook";
+				PRODUCT_NAME = "ambre-hook";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		CF000000000000000000002B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.samitfifha.ambre.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		CF000000000000000000002C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.samitfifha.ambre.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		CF000000000000000000003E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/AmbreWidget.entitlements;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.samitfifha.ambre.widget";
+				PRODUCT_NAME = AmbreWidget;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		CF000000000000000000003F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/AmbreWidget.entitlements;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.samitfifha.ambre.widget";
+				PRODUCT_NAME = AmbreWidget;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CF000000000000000000000F /* Build configuration list for PBXProject "Ambre" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF000000000000000000001C /* Debug */,
+				CF000000000000000000001D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CF0000000000000000000010 /* Build configuration list for PBXNativeTarget "Ambre" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF000000000000000000001E /* Debug */,
+				CF000000000000000000001F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CF0000000000000000000011 /* Build configuration list for PBXNativeTarget "ambre-hook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF0000000000000000000020 /* Debug */,
+				CF0000000000000000000021 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CF000000000000000000002D /* Build configuration list for PBXNativeTarget "AmbreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF000000000000000000002B /* Debug */,
+				CF000000000000000000002C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CF0000000000000000000041 /* Build configuration list for PBXNativeTarget "AmbreWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF000000000000000000003E /* Debug */,
+				CF000000000000000000003F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		CF000000000000000000000E /* XCLocalSwiftPackageReference "Packages/AmbreKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/AmbreKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CF0000000000000000000006 /* AmbreKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CF000000000000000000000E /* XCLocalSwiftPackageReference "Packages/AmbreKit" */;
+			productName = AmbreKit;
+		};
+		CF0000000000000000000007 /* AmbreKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CF000000000000000000000E /* XCLocalSwiftPackageReference "Packages/AmbreKit" */;
+			productName = AmbreKit;
+		};
+		CF0000000000000000000023 /* AmbreKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CF000000000000000000000E /* XCLocalSwiftPackageReference "Packages/AmbreKit" */;
+			productName = AmbreKit;
+		};
+		CF000000000000000000002F /* AmbreWidgetViews */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CF000000000000000000000E /* XCLocalSwiftPackageReference "Packages/AmbreKit" */;
+			productName = AmbreWidgetViews;
+		};
+		CF0000000000000000000031 /* AmbreKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CF000000000000000000000E /* XCLocalSwiftPackageReference "Packages/AmbreKit" */;
+			productName = AmbreKit;
+		};
+		CF0000000000000000000033 /* AmbreWidgetViews */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CF000000000000000000000E /* XCLocalSwiftPackageReference "Packages/AmbreKit" */;
+			productName = AmbreWidgetViews;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CF0000000000000000000001 /* Project object */;
+}
